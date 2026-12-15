@@ -50,6 +50,7 @@ fa9f58636589571600963d7d1f103e8fb1018c44a6e5426c45f1a685cafc3ebd  ./recurring-cr
 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  ./recurring-crm-import-guard/tests/__init__.py
 926749225d84dbd620f47d6456646944d64a9054095797b61d1523a628f61b2c  ./recurring-crm-import-guard/tests/test_rig.py
 b0a58b09f3877491f5a3e0b0f488c13e710b7df955887a0ce2d2e3d494b00996  ./recurring-crm-import-guard/tests/test_vendored.py
+2aa9fb9e61884dc9d47355074706c33af7ae419733ca6bf07895555ee9c51c42  ./recurring-crm-import-guard/vendor/VENDOR.sha256
 006523881c6e92fb669b1410fd2256c1975b1b5e3660a3f7b24d48a9610ef7d3  ./recurring-crm-import-guard/vendor/VENDORED.md
 81a010fb0e80ad2bdea8267f3334ae150495ec41065dd076990e434524d146f4  ./recurring-crm-import-guard/vendor/crm-import-failclosed-gate/.env.example
 bc798aa202d788069a93b17073448a57e71b62fe05acf924dc0fed21bfa7da66  ./recurring-crm-import-guard/vendor/crm-import-failclosed-gate/.gitignore
