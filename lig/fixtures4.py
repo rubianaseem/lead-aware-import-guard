@@ -116,6 +116,15 @@ class _H(BaseHTTPRequestHandler):
         else:
             return self._send(404, {"error": "not found"})
         step = w.next_step(ep)
+        # data faults describe the whole read, not one page: remember them for the following pages of this read
+        sticky = getattr(w, "sticky", None)
+        if sticky is None:
+            sticky = w.sticky = {}
+        if any(k in step for k in ("future", "truncated", "drop_optout")) or (ep, "start") in sticky:
+            if p == SOQL or not p.startswith(SOQL + "/"):
+                sticky[(ep, "start")] = {k: step[k] for k in ("future", "truncated", "drop_optout") if k in step}
+            for k, v in sticky.get((ep, "start"), {}).items():
+                step.setdefault(k, v)
         date = w.now + timedelta(minutes=step.get("date_min", 0))
         hdr = {"Date": format_datetime(date.astimezone(timezone.utc), usegmt=True)}
         st = step.get("status", 200)
