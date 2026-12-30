@@ -1,3 +1,5 @@
+This project now lives in [crm-import-change-control](https://github.com/rubianaseem/crm-import-change-control/tree/main/04-lead-aware-import-guard). This repository is archived and kept for history.
+
 # Lead-Aware Import Guard
 
 **Checks a CRM import against Salesforce Lead and Contact opt-outs, re-checks them at apply time and only removes rows, holds revenue-band columns mapped to number properties, and reads workflow, list and report dependencies from the source instead of a local file.**
